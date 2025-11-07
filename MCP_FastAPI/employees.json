@@ -1,0 +1,17 @@
+{
+    "1": {
+        "id": 1,
+        "name": "Chandini",
+        "gender": "Female"
+    },
+    "2": {
+        "id": 2,
+        "name": "John Doe",
+        "gender": "male"
+    },
+    "3": {
+        "id": 3,
+        "name": "Alice",
+        "gender": "female"
+    }
+}

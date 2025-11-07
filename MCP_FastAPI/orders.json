@@ -1,0 +1,14 @@
+{
+    "101": {
+        "order_id": 101,
+        "customer_name": "Alice",
+        "product": "Laptop",
+        "quantity": 2
+    },
+    "102": {
+        "order_id": 102,
+        "customer_name": "John Doe",
+        "product": "Laptop",
+        "quantity": 2
+    }
+}
